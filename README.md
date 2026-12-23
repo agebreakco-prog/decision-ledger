@@ -140,3 +140,7 @@ To give judges access, run `npx forge deploy -e production`. Then in the develop
 - Numbers are compared only when they use the same unit. A bare number with no unit, such as "Node 20" vs "Node 22", is not treated as a threshold.
 - KVS reads the whole ledger, which is fine for up to about 1,000 decisions. Larger ledgers should move to the Forge SQL free tier with per-label indexes.
 - The Teamwork Graph API is in Preview. If the admin declines the graph scopes, the app falls back to the recorded decision owner.
+
+## AI disclosure
+
+Created by AI (Claude, by Anthropic) at Mick Paja's direction.
